@@ -1,0 +1,19 @@
+# legal-document-thumbnail-service
+
+> A typed Python service for signed legal document thumbnails and deadline follow-up.
+
+## What this repository proves
+
+User outcome: A compact typed workflow for thumbnail delivery and deadline follow-up.
+Use case: legal document thumbnails
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: storage.bucket.create, image.upload, image.resize
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_signed_document_thumbnails.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
